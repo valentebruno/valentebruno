@@ -1,6 +1,14 @@
-# Bruno Valente · Senior iOS Engineer, Apple Platforms Architect & Transmedia Storyteller
+# Bruno Valente · iOS Engineer & Apple Platforms Architect
 
-I helped bring Gilberto Gil’s Salvador Carnival to viewers on the web. At Punch!, I worked on an iPad book that Ziraldo could autograph for a child, just as he could at a book fair. Today I work with engineering and editorial teams on live video, interactive publishing, and iOS apps that need to keep working through a major change.
+Your team wants to replace the iPhone app. Your customer just wants to pay the phone bill. What can you change in the next release?
+
+At Ooredoo Oman, through TIMWE, I led the migration from Xamarin to native Swift for the app customers used to pay bills and manage their mobile plans. When I look at a migration today, I start with one thing a customer needs to finish. Then I ask which part of the code we can replace and how we’ll know that journey still works.
+
+Here’s a small example from *Swift in Practice*. A team wants to use `async/await`, but several screens still depend on a callback. The adapter lets one screen move first. The others can keep calling the service as they do today. [Read the Swift example](https://github.com/valentebruno/swift-in-practice-examples/blob/main/03-swift-6-migration-playbook/04-testing-before-refactoring.swift).
+
+A publisher once put a different version of that question in front of us. A child brings an iPad to a book fair. Ziraldo is there to sign her book. Where does he sign?
+
+At Punch!, I led development of *O Menino da Terra* for iPad. Ziraldo could sign directly inside the child’s copy. That small interaction kept something readers valued about a printed book. [Read the launch story](https://www.publishnews.com.br/materias/2011/09/08/65034-emo-menino-da-terraem-foi-parar-no-ipad).
 
 [linkedin.com/in/valentebruno](https://www.linkedin.com/in/valentebruno/) · [swiftinpractice.com](https://swiftinpractice.com/) · [ORCID 0009-0005-1449-7139](https://orcid.org/0009-0005-1449-7139)
 
@@ -14,7 +22,6 @@ I helped bring Gilberto Gil’s Salvador Carnival to viewers on the web. At Punc
 ## Selected client work
 
 - **Bosch Power Tools, through ALTEN.** I worked on the iPhone integration for connected robotic lawn mowers. Owners could start or pause mowing remotely and set a schedule from their phone. [Bosch Smart Gardening](https://apps.apple.com/us/app/bosch-smart-gardening/id1445549603)
-- **Ooredoo Oman, through TIMWE.** I led the migration from Xamarin to native Swift for the app customers used to pay bills and manage their mobile plans.
 - **Usercentrics.** I improved accessibility in the iOS SDK and added XCTest coverage to catch regressions before SDK releases.
 
 ## Awards and recognition
@@ -25,10 +32,10 @@ I helped bring Gilberto Gil’s Salvador Carnival to viewers on the web. At Punc
 
 ## Swift in Practice
 
-I publish the engineering decisions behind my work. The streaming edition explores HLS playback on Apple devices. The Swift 6 guide shows how to wrap a callback-based service in an `async/await` interface so a team can migrate one caller at a time. [Read the HLS guide](https://swiftinpractice.com/editions/4-understanding-hls-a-practical-guide-for-swift-developers/) · [Inspect the Swift adapter](https://github.com/valentebruno/swift-in-practice-examples/blob/main/03-swift-6-migration-playbook/04-testing-before-refactoring.swift) · [Subscribe on LinkedIn](https://www.linkedin.com/newsletters/swift-in-practice-7380685705250963456)
+I publish the engineering decisions behind my work. The streaming edition explores HLS playback on Apple devices. [Read the HLS guide](https://swiftinpractice.com/editions/4-understanding-hls-a-practical-guide-for-swift-developers/) · [Subscribe on LinkedIn](https://www.linkedin.com/newsletters/swift-in-practice-7380685705250963456)
 
 ## Work with me
 
-I work remotely from Portugal through Valente & Frade. I founded the Rio de Janeiro chapter of CocoaHeads and researched human–algorithm interaction at the University of São Paulo. [CocoaHeads Brasil](https://github.com/CocoaHeadsBrasil) · [USP’s Oscar Sala Chair](https://www.iea.usp.br/pesquisa/catedras-e-convenios/catedra-oscar-sala/titular-catedra/virgilio-almeida/2025CatedraOscarSalaListapesquisadores.pdf)
+I founded the Rio de Janeiro chapter of CocoaHeads and researched human–algorithm interaction at the University of São Paulo. [CocoaHeads Brasil](https://github.com/CocoaHeadsBrasil) · [USP’s Oscar Sala Chair](https://www.iea.usp.br/pesquisa/catedras-e-convenios/catedra-oscar-sala/titular-catedra/virgilio-almeida/2025CatedraOscarSalaListapesquisadores.pdf)
 
-If you’re planning a streaming experience, turning a book or broadcast into an interactive experience, or trying to get an iOS release out the door, tell me what your audience needs to be able to do. [Message me on LinkedIn](https://www.linkedin.com/in/valentebruno/)
+I work remotely from Portugal through Valente & Frade with teams building iOS apps, live video and interactive publications. If you’re planning a release and there’s one part of the experience you’re worried about changing, [tell me about it](https://www.linkedin.com/in/valentebruno/).
